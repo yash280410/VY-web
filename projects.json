@@ -1,0 +1,8 @@
+[{"t":"Search expand","g":"Input","d":"Tap the search icon at the top."},
+{"t":"Tab pill glide","g":"Motion","d":"Switch the tabs above."},
+{"t":"Toggle squash","g":"Input","d":"Press the dark mode switch."},
+{"t":"Origin-aware menu","g":"Motion","d":"The menu grows from its button."},
+{"t":"Magnetic buttons","g":"Motion","d":"Move your mouse over a main button."},
+{"t":"Velocity tilt","g":"Motion","d":"Sweep your pointer across this card."},
+{"t":"Liquid heart","g":"Input","d":"Tap the heart in the top panel."},
+{"t":"Button to progress","g":"Input","d":"Send the form to see it fill."}]

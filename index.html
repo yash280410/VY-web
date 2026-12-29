@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<title>VY Studio | This website is the demo</title>
+<meta name="description" content="VY Studio builds websites, booking systems and automation. Try our interactions live.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#top">VY Studio</a>
+<div class="search"><button id="sbtn" aria-label="Search demos">⌕</button><input id="q" placeholder="Search demos" aria-label="Search demos"></div>
+<button id="mbtn" aria-expanded="false">Menu</button></header>
+<nav id="menu"><a href="#demo">Demo</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<main id="top">
+<section class="hero"><div><h1>Websites that respond.</h1><p>This site is our demo. Tap, drag and type to feel what we can build for you.</p><a class="btn mag" href="#contact">Start a project</a> <a class="btn ghost mag" href="#demo">Try the demo</a></div>
+<div class="stage"><div class="win tilt" id="drag"><small>Drag me</small><h3>Your website</h3><div class="bar"></div><div class="bar short"></div><button class="heart" aria-label="Like" aria-pressed="false"><span></span></button></div></div></section>
+<section id="demo"><h2>Live demo</h2><div class="tabs" role="group"><i id="pill"></i><button class="on">All</button><button>Motion</button><button>Input</button></div>
+<div class="grid" id="cards"></div><p id="empty" hidden>No match. Try another word.</p>
+<label class="switch"><input type="checkbox" id="theme"><span></span>Dark mode</label></section>
+<section id="services"><h2>Services</h2><ul class="rows"><li><b>Websites</b>Business and portfolio sites</li><li><b>Stores</b>Catalogue, cart and orders</li><li><b>Booking</b>Appointments and table requests</li><li><b>Automation</b>Enquiries saved and emailed to you</li></ul></section>
+<section id="process"><h2>Process</h2><ol class="rows"><li><b>Plan</b>We agree on pages and goals</li><li><b>Design</b>You review the look</li><li><b>Build</b>We develop and test</li><li><b>Launch</b>We publish and maintain</li></ol></section>
+<section id="contact"><h2>Let’s talk</h2><p><a href="https://wa.me/917775902151">WhatsApp</a> &nbsp; <a href="tel:+917775902151">Call</a> &nbsp; <a href="mailto:yashnarwade2121@gmail.com">Email</a> &nbsp; <a href="https://instagram.com/yash_narwade_2804">Instagram</a></p>
+<form id="f"><input name="full_name" placeholder="Full name" aria-label="Full name" required minlength="2"><input name="email" type="email" placeholder="Email" aria-label="Email" required><input name="phone" type="tel" placeholder="Phone" aria-label="Phone" required minlength="8" maxlength="18">
+<select name="service_type" aria-label="Service"><option>Website Development</option><option>E-commerce</option><option>Booking System</option><option>Business Automation</option><option>Other</option></select>
+<textarea name="project_description" rows="4" placeholder="About your project" aria-label="About your project" required minlength="10" maxlength="2000"></textarea>
+<input class="hp" name="website" tabindex="-1" aria-hidden="true">
+<label><input type="checkbox" name="consent" required> Use my details to reply to me</label>
+<div class="dock"><button class="btn send"><i></i><span>Send enquiry</span></button></div><p id="msg" role="status"></p></form></section>
+</main><footer>© 2026 VY Studio. Your details are used only to reply to you.</footer>
+<script src="app.js"></script></body></html>
